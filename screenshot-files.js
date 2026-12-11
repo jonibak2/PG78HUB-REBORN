@@ -48,6 +48,5 @@ const screenshotFiles = [
   "photo_2026-05-04_23-22-45 (2).jpg",
   "photo_2026-05-04_23-22-45 (3).jpg",
   "photo_2026-05-04_23-22-45.jpg",
-  "Screenshot_49.png",
-  "pg78-team-2026-12-06.png"
+  "Screenshot_49.png"
 ];
