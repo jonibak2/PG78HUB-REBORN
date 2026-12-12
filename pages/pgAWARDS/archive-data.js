@@ -51,21 +51,8 @@
       </article>
     `,
     26: `
-      <article class="featured-card reveal" style="--delay:0ms">
-        <img class="featured-card-img" src="https://picsum.photos/id/64/800/1200" alt="Крупная номинация 26" loading="lazy">
-        <div class="featured-card-overlay"></div>
-        <div class="featured-card-content">
-          <h3 class="featured-card-title">Номинация 26</h3>
-        </div>
-      </article>
-
-      <article class="featured-card reveal" style="--delay:100ms">
-        <img class="featured-card-img" src="https://picsum.photos/id/1025/800/1200" alt="Крупная номинация 26" loading="lazy">
-        <div class="featured-card-overlay"></div>
-        <div class="featured-card-content">
-          <h3 class="featured-card-title">Номинация 26</h3>
-        </div>
-      </article>
+      <article class="featured-card"><img src="assets/pgAWARDS26/game.png" alt="Игра года — Deadlock" loading="lazy"><div class="featured-card-content"><h3 class="featured-card-title">Игра года</h3></div></article>
+      <article class="featured-card"><img src="assets/pgAWARDS26/event.png" alt="Событие — Лицо Драгомана" loading="lazy"><div class="featured-card-content"><h3 class="featured-card-title">Событие</h3></div></article>
     `
   };
 
@@ -277,10 +264,8 @@
     `,
     26: `
       <div class="nomination-grid">
-        <div class="nomination-card"><div class="nomination-title">Номинация 26</div><img src="https://picsum.photos/id/64/800/1200" alt="Номинация 26"></div>
-        <div class="nomination-card"><div class="nomination-title">Номинация 26</div><img src="https://picsum.photos/id/1025/800/1200" alt="Номинация 26"></div>
-        <div class="nomination-card"><div class="nomination-title">Номинация 26</div><img src="https://picsum.photos/id/1011/800/1200" alt="Номинация 26"></div>
-        <div class="nomination-card"><div class="nomination-title">Номинация 26</div><img src="https://picsum.photos/id/1005/800/1200" alt="Номинация 26"></div>
+        <div class="nomination-card"><div class="nomination-title">Провал</div><img src="assets/pgAWARDS26/fail.png" alt="Провал — Хома покинул сервер" loading="lazy"></div>
+        <div class="nomination-card"><div class="nomination-title">Порядочный</div><img src="assets/pgAWARDS26/conduct.png" alt="Порядочный — Олесь" loading="lazy"></div>
       </div>
     `
   };

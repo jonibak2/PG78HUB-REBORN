@@ -18,7 +18,6 @@ for(const person of birthdays.filter(person=>person.name!=='PG78').sort((a,b)=>a
   peopleAlbum.append(figure);
 }
 
-document.querySelector('#copy-banner').addEventListener('click',async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText('<a href="https://jonibak2.github.io/PG78HUB-REBORN/"> PG78 — место встречи своих </a>');status.textContent='HTML скопирован!'}catch{status.textContent='PG78: jonibak2.github.io/PG78HUB-REBORN/'}});
 
 const radioButton=document.querySelector('#open-radio');
 const radioAudio=document.querySelector('#radio-audio');
