@@ -2,7 +2,7 @@ const birthdays=[{name:'Андрей',month:11,day:1,avatar:'andrew.png'},{name:
 const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Jerusalem',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const today=Date.UTC(+parts.year,+parts.month-1,+parts.day);
 const next=birthdays.map(b=>{let date=Date.UTC(+parts.year,b.month-1,b.day);if(date<today)date=Date.UTC(+parts.year+1,b.month-1,b.day);return {...b,date,days:Math.round((date-today)/86400000)}}).sort((a,b)=>a.date-b.date)[0];
-document.querySelector('#birthday-person').href=`calendar.html?year=${new Date(next.date).getUTCFullYear()}&month=${next.month}&day=${next.day}`;
+document.querySelector('#birthday-person').href=`calendar/?year=${new Date(next.date).getUTCFullYear()}&month=${next.month}&day=${next.day}`;
 document.querySelector('#birthday-name').textContent=next.name;document.querySelector('#birthday-avatar').src='assets/pgCALENDAR/'+next.avatar;document.querySelector('#birthday-avatar').alt=next.name;document.querySelector('#birthday-date').textContent=new Date(next.date).toLocaleDateString('ru-RU',{day:'numeric',month:'long',timeZone:'UTC'});document.querySelector('#birthday-count').textContent=next.days===0?'Сегодня! Поздравляем!':'До дня рождения: '+next.days+' дн.';
 
 const peopleAlbum=document.querySelector('#calendar-people');

@@ -79,28 +79,29 @@ function renderYear(year) {
     get('year-mark').append(title);
   } else {
     const logo = document.createElement('img');
-    logo.src = year === '24' ? 'assets/logos/pgA24-transparent.png' : `assets/logos/pgA${year}.png`;
+    logo.src = year === '24' ? '../pages/pgAWARDS/assets/logos/pgA24-transparent.png' : `../pages/pgAWARDS/assets/logos/pgA${year}.png`;
     logo.alt = `PGA${year}`;
     get('year-mark').append(logo);
   }
   get('ceremony-title').textContent = `ЦЕРЕМОНИЯ / 20${year}`;
   const nominations = get('year-content');
-  nominations.innerHTML = yearContentTemplates[year];
-  nominations.querySelector('.nomination-grid').insertAdjacentHTML('afterbegin', featuredContentTemplates[year]);
+  nominations.innerHTML = yearContentTemplates[year].replaceAll('src="assets/', 'src="../pages/pgAWARDS/assets/');
+  nominations.querySelector('.nomination-grid').insertAdjacentHTML('afterbegin', featuredContentTemplates[year].replaceAll('src="assets/', 'src="../pages/pgAWARDS/assets/'));
   prepareCards(nominations);
   if (year === '23') {
-    get('ceremony-content').innerHTML = playerMarkup('assets/pgAWARDS23/happynewyear.mp4', 'Церемония PGA23');
+    get('ceremony-content').innerHTML = playerMarkup('../pages/pgAWARDS/assets/pgAWARDS23/happynewyear.mp4', 'Церемония PGA23');
     setupVideo(get('ceremony-content'));
   } else {
     const id = { '24': 'pxW-TnZgw5Y', '25': 'KlwKqslUrGA', '26': '0e8ks9CBKaI' }[year];
-    get('ceremony-content').innerHTML = `<a class="ceremony-link" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer" aria-label="Смотреть PGA${year} на YouTube"><img src="assets/thumnails/pgA${year}_Thumb.${year === '26' ? 'png' : 'jpg'}" alt="Церемония PGA${year}"><span>СМОТРЕТЬ НА YOUTUBE »</span></a>`;
+    get('ceremony-content').innerHTML = `<a class="ceremony-link" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer" aria-label="Смотреть PGA${year} на YouTube"><img src="../pages/pgAWARDS/assets/thumnails/pgA${year}_Thumb.${year === '26' ? 'png' : 'jpg'}" alt="Церемония PGA${year}"><span>СМОТРЕТЬ НА YOUTUBE »</span></a>`;
   }
-  const recapSources = { '23': 'assets/pgAWARDS23/yakakayu.mp4', '24': 'assets/pgAWARDS24/perdez.mp4', '25': 'assets/pgAWARDS25/goda.mp4', '26': 'assets/pgAWARDS26/recap.mp4' };
+  const recapSources = { '23': '../pages/pgAWARDS/assets/pgAWARDS23/yakakayu.mp4', '24': '../pages/pgAWARDS/assets/pgAWARDS24/perdez.mp4', '25': '../pages/pgAWARDS/assets/pgAWARDS25/goda.mp4', '26': '../pages/pgAWARDS/assets/pgAWARDS26/recap.mp4' };
   get('recap-content').innerHTML = playerMarkup(recapSources[year], `Откат 20${year} года`);
   setupVideo(get('recap-content'));
   document.title = 'PG78';
   const url = new URL(window.location.href);
-  url.searchParams.set('year', `20${year}`);
+  if (year === '26') url.searchParams.delete('year');
+  else url.searchParams.set('year', `20${year}`);
   history.replaceState(null, '', url);
 }
 

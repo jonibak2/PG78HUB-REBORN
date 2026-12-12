@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PG78</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="PG78">
+<meta name="application-name" content="PG78">
+<meta name="theme-color" content="#0d0d20">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../pages/pgCALENDAR/calendar.css">
+  <script src="../ticker.js" defer></script>
+  <script src="../pages/pgCALENDAR/calendar.js" defer></script>
+</head>
+<body>
+<div class="site calendar-site" id="top">
+  <header class="masthead">
+    <a class="masthead-link" href="../#top" aria-label="На главную страницу PG78"></a>
+    <div class="orb" aria-hidden="true">78</div>
+    <div class="wordmark"><div class="welcome-small">WELCOME TO THE WORLD OF</div><h1>PG<span>78</span></h1></div>
+    <div class="header-note" aria-hidden="true"><img class="banner-character" src="../assets/banner-character.png" alt=""></div>
+  </header>
+  <nav class="topnav" aria-label="Разделы сайта"><a href="../#top">Главная</a><span>✦</span><a href="../#feed">Лента</a><span>✦</span><a href="./" aria-current="page">Календарь</a><span>✦</span><a href="../awards/">PG Awards</a><span>✦</span><a href="../https://www.ngplus.top/">ngplus.top</a></nav>
+  <div class="ticker"><b>PG78 CALENDAR »</b><div><span>7878787878787878787878</span></div></div>
+
+  <div class="calendar-layout">
+    <aside class="calendar-aside">
+      <section class="panel"><h2>◆ НАВИГАЦИЯ</h2><div class="navbuttons"><a class="gem" href="../#top">Главная страница</a><a class="gem active" href="./">Дни рождения</a><a class="gem" href="../#feed">Лента событий</a><a class="gem gold" href="../awards/">PG Awards</a><a class="gem" href="../https://www.ngplus.top/">ngplus.top</a><a class="gem" href="../#album">Наши люди</a></div></section>
+      <section class="panel next-panel"><h2>◆ СКОРО ПРАЗДНИК</h2><div id="next-birthday" class="pad centered"></div></section>
+      <section class="panel upcoming-panel"><h2>◆ БЛИЖАЙШИЕ ДАТЫ</h2><div class="upcoming-list" id="upcoming-list"></div></section>
+    </aside>
+
+    <main class="calendar-main">
+      <section class="panel calendar-window" aria-labelledby="calendar-heading">
+        <h2 id="calendar-heading">◆ ДНИ РОЖДЕНИЯ <span id="birthday-total"></span></h2>
+        <div class="year-toolbar"><button type="button" class="native" id="prev-year" aria-label="Предыдущий год">&lt; Назад</button><strong id="current-year" aria-live="polite"></strong><button type="button" class="native" id="next-year" aria-label="Следующий год">Вперёд &gt;</button><button type="button" class="native today-button" id="today-button">Этот год</button></div>
+        <div class="month-jump" id="month-jump" aria-label="Перейти к месяцу"></div>
+        <div class="months-grid" id="all-calendars"></div>
+      </section>
+    </main>
+  </div>
+  <footer><div class="footer-links"><a href="../#top">На главную</a> | <a href="../#feed">Лента</a> | <a href="../awards/">PG Awards</a></div></footer>
+</div>
+
+<div class="calendar-overlay" id="calendar-overlay" hidden>
+  <section class="birthday-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <div class="dialog-titlebar"><span id="dialog-title">День рождения</span><button type="button" class="dialog-close" id="dialog-close" aria-label="Закрыть">×</button></div>
+    <div id="dialog-content" class="dialog-content"></div>
+    <div class="dialog-actions"><button type="button" class="native" id="dialog-ok">Закрыть</button></div>
+  </section>
+</div>
+</body>
+</html>
