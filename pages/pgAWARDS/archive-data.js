@@ -266,6 +266,8 @@
       <div class="nomination-grid">
         <div class="nomination-card"><div class="nomination-title">Провал</div><img src="assets/pgAWARDS26/fail.png" alt="Провал — Хома покинул сервер" loading="lazy"></div>
         <div class="nomination-card"><div class="nomination-title">Порядочный</div><img src="assets/pgAWARDS26/conduct.png" alt="Порядочный — Олесь" loading="lazy"></div>
+        <div class="nomination-card"><div class="nomination-title">БезПорядочный</div><img src="assets/pgAWARDS26/disorder.png" alt="БезПорядочный — Бодя" loading="lazy"></div>
+        <div class="nomination-card"><div class="nomination-title">Откат года</div><img src="assets/pgAWARDS26/recap-card.png" alt="Откат года — Слюнявка" loading="lazy"></div>
       </div>
     `
   };
